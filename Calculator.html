@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="Calculator.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body id="body">
+    <div id="Calculator">
+        <div id="top-bar">
+            <p class="name">calc</p>
+            <div id="theme">
+                <p>THEME</p>
+                <div id="theme-buts">
+                    <label for="radio1">1<input type="radio" id="radio1" name="theme"></label>
+                    <label for="radio2">2<input type="radio" id="radio2" name="theme"></label>
+                    <label for="radio3">3<input type="radio" id="radio3" name="theme"></label> 
+                </div>
+            </div>
+        </div>
+
+        <div id="calc-screen">
+            <div id="screen">
+
+            </div>
+        </div>
+
+        <div id="calc-body">
+            <div id="calc-buts">
+                <div id="upper-buts">
+                    <button class="buts" id="7">7</button>
+                    <button class="buts" id="8">8</button>
+                    <button class="buts" id="9">9</button>
+                    <button id="del-but">DEL</button>
+                    <button class="buts" id="4">4</button>
+                    <button class="buts" id="5">5</button>
+                    <button class="buts" id="6">6</button>
+                    <button class="buts" id="plus">+</button>
+                    <button class="buts" id="1">1</button>
+                    <button class="buts" id="2">2</button>
+                    <button class="buts" id="3">3</button>
+                    <button class="buts" id="minus">-</button>
+                    <button class="buts" id="decimal">.</button>
+                    <button class="buts" id="0">0</button>
+                    <button class="buts" id="divide">/</button>
+                    <button class="buts" id="multiply">x</button>
+                </div>
+ 
+                <div id="lower-buts">
+                    <button id="reset-but">RESET</button>
+                    <button id="equal-but">=</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        let radio1 = document.getElementById("radio1");
+        let radio2 = document.getElementById("radio2");
+        let radio3 = document.getElementById("radio3");
+        let body = document.getElementById("body");
+        let calcScreen = document.getElementById("calc-screen");
+        let screen = document.getElementById("screen")
+        let calcBody = document.getElementById("calc-body");
+        let display = document.getElementById("screen");
+        let buts = document.querySelectorAll("buts");
+        let one = document.getElementById("1");
+        let two = document.getElementById("2");
+        let three = document.getElementById("3");
+        let four = document.getElementById("4");
+        let five = document.getElementById("5");
+        let six = document.getElementById("6");
+        let seven = document.getElementById("7");
+        let eight = document.getElementById("8");
+        let nine = document.getElementById("9");
+        let zero = document.getElementById("0");
+        let add = document.getElementById("plus");
+        let subtract = document.getElementById("minus");
+        let divide = document.getElementById("divide");
+        let multiply = document.getElementById("multiply");
+        let decimal = document.getElementById("decimal");
+        let del= document.getElementById("del-but");
+        let reset = document.getElementById("reset-but");
+        let equals = document.getElementById("equal-but");
+
+        one.addEventListener("click", () => {
+            console.log(1);
+            display.innerHTML += "1";
+        })
+        two.addEventListener("click", () => {
+            console.log(2);
+            display.innerHTML += "2";
+        })
+        three.addEventListener("click", () => {
+            console.log(3);
+            display.innerHTML += "3";
+        })
+        four.addEventListener("click", () => {
+            console.log(4);
+            display.innerHTML += "4";
+        })
+        five.addEventListener("click", () => {
+            console.log(5);
+            display.innerHTML += "5";
+        })
+        six.addEventListener("click", () => {
+            console.log(6);
+            display.innerHTML += "6";
+        })
+        seven.addEventListener("click", () => {
+            console.log(7);
+            display.innerHTML += "7";
+        })
+        eight.addEventListener("click", () => {
+            console.log(8);
+            display.innerHTML += "8";
+        })
+        nine.addEventListener("click", () => {
+            console.log(9);
+            display.innerHTML += "9";
+        })
+        zero.addEventListener("click", () => {
+            console.log(0);
+            display.innerHTML += "0";
+        })
+        add.addEventListener("click", () => {
+            console.log();
+            display.innerHTML += "+";
+        })
+        subtract.addEventListener("click", () => {
+            console.log();
+            display.innerHTML += "-";
+        })
+        divide.addEventListener("click", () => {
+            console.log();
+            display.innerHTML += "/";
+        })
+        multiply.addEventListener("click", () => {
+            console.log();
+            display.innerHTML += "*";
+        })
+        decimal.addEventListener("click", () => {
+            console.log();
+            display.innerHTML += ".";
+        })
+        del.addEventListener("click", () => {
+            display.innerHTML = display.innerHTML.slice(0, -1);
+        })
+        reset.addEventListener("click", () => {
+            display.innerHTML = "";
+        })
+        equals.addEventListener("click", () => {
+            let result = eval(display.innerHTML);
+            display.innerHTML = result;
+        })
+        radio1.addEventListener("click", () => {
+            body.style.backgroundColor = "#3B4664"
+            calcScreen.style.backgroundColor = "#1A2034"
+            screen.style.backgroundColor = "#1A2034"
+            calcBody.style.backgroundColor = "#1d2843be"
+            buts.forEach(button => {
+                button.style.backgroundColor = "#EAE5DF"
+                button.style.color = "#1d2843e6"
+                button.style.borderColor = "#817d77d0"
+            })
+            del.style.backgroundColor = "#4f5d8fcb"
+            del.style.color = "#EAE5DF"
+            del.style.borderColor = "#101b3953"
+            reset.style.backgroundColor = "#4f5d8fcb"
+            reset.style.color = "#EAE5DF"
+            reset.style.borderColor = "#101b3953"
+            equals.style.backgroundColor = "#D43D30"
+            equals.style.borderColor = "#ec2412"
+            equals.style.color = "#EAE5DF"
+        })
+        radio2.addEventListener("click", () => {
+            body.style.backgroundColor = "#426B60"
+            calcScreen.style.backgroundColor = "#172C29"
+            screen.style.backgroundColor = "#172C29"
+            calcBody.style.backgroundColor = "#243D39"
+            buts.forEach(button => {
+                button.style.backgroundColor = "#EAE5DF"
+                button.style.color = "#648B7C"
+                button.style.borderColor = "#817d77d0"
+            })
+            del.style.backgroundColor = "#426B60"
+            del.style.color = "#EAE5DF"
+            del.style.borderColor = "#101b3953"
+            reset.style.backgroundColor = "#426B60"
+            reset.style.color = "#EAE5DF"
+            reset.style.borderColor = "#101b3953"
+            equals.style.backgroundColor = "#D97745"
+            equals.style.borderColor = "#ec2412"
+            equals.style.color = "#EAE5DF"
+        })
+        radio3.addEventListener("click", () => {
+            body.style.backgroundColor = "#514467"
+            calcScreen.style.backgroundColor = "#201B2E"
+            screen.style.backgroundColor = "#201B2E"
+            calcBody.style.backgroundColor = "#302944"
+            buts.forEach(button => {
+                button.style.backgroundColor = "#EAE5DF"
+                button.style.color = "#201B2E"
+                button.style.borderColor = "#817d77d0"
+            })
+            del.style.backgroundColor = "#514467"
+            del.style.color = "#EAE5DF"
+            del.style.borderColor = "#101b3953"
+            reset.style.backgroundColor = "#514467"
+            reset.style.color = "#EAE5DF"
+            reset.style.borderColor = "#101b3953"
+            equals.style.backgroundColor = "#D66B91"
+            equals.style.borderColor = "#ec2412"
+            equals.style.color = "#EAE5DF"
+        })
+    </script>
+</body>
+</html>

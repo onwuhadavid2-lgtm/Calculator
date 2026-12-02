@@ -1,0 +1,133 @@
+*{
+    font-family: 'League Spartan', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: #3B4664;
+}
+#Calculator{
+    width: 600px;
+    justify-self: center;
+    margin-top: 30px;
+}
+#top-bar .name{
+    font-weight: 700;
+    font-size: 28px;
+    color: white;
+}
+#top-bar p{
+    font-weight: 700;
+    font-size: 16px;
+    color: white;
+}#top-bar{
+    display: flex;
+    gap: 410px;  
+}
+#theme{
+    display: grid;
+    grid-template-columns: auto;
+    gap: 5px;
+    justify-self: center;
+}
+#theme p{
+    padding-left: 13px;
+}
+#theme-buts input{
+    margin-left: 4px;
+    margin-right: 4px;
+}
+#calc-screen{
+    width: 540px;
+    height: 110px;
+    background-color: #1A2034;
+    margin-top: 20px;
+    border-radius: 7px;
+    font-size: 60px;
+    font-weight: 700;
+    color: white;
+}
+#screen{
+    background-color: #1A2034;
+    margin-top: 20px;
+    border-radius: 7px;
+    font-size: 60px;
+    font-weight: 700;
+    color: white;
+    justify-self: right;
+    padding-bottom: 20px;
+    padding-top: 30px;
+    padding-right: 40px;
+}
+#calc-body{
+    width: 480px;
+    height: 325px;
+    background-color: #1d2843be;
+    border-radius: 10px;
+    margin-top: 20px;
+    padding: 30px;
+}
+.buts{
+    background-color: #EAE5DF;
+    color: #1d2843e6;
+    border: none;
+    border-radius: 6px;
+    font-size: 27px;
+    font-weight: 700;
+    border-bottom: 2.5px solid #817d77d0;
+    width: 100px;
+    height: 50px;
+}
+#del-but{
+    background-color: #4f5d8fcb;
+    color: #EAE5DF;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: 700;
+    border-bottom: 2.5px solid #101b3953;
+    width: 100px;
+    height: 50px;
+}
+#reset-but{
+    background-color: #4f5d8fcb;
+    color: #EAE5DF;
+    border: none;
+    width: 220px;
+    height: 50px;
+    border-radius: 6px;
+    border-bottom: 2.5px solid #101b3953;
+    font-size: 18px;
+    font-weight: 700;
+}
+#equal-but{
+    background-color: #D43D30;
+    color: #EAE5DF;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    width: 220px;
+    height: 50px;
+    border-radius: 6px;
+    border-bottom: 2.5px solid #ec2412;
+}
+#lower-buts{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+#upper-buts{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-self: center;
+    gap: 20px;
+    align-items: center;
+}
+#calc-buts{
+    display: grid;
+    grid-template-columns: auto;
+    gap: 20px;
+}
+input[type="radio"] {
+    accent-color: #D43D30;
+}
